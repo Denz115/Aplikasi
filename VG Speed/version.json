@@ -1,9 +1,9 @@
 {
-  "version": "2.6",
-  "versionCode": 8,
-  "file": "VGSpeed-v2.6.apk",
-  "url": "https://raw.githubusercontent.com/Denz115/Aplikasi/main/VG%20Speed/VGSpeed-v2.6.apk",
+  "version": "2.7",
+  "versionCode": 9,
+  "file": "VGSpeed-v2.7.apk",
+  "url": "https://raw.githubusercontent.com/Denz115/Aplikasi/main/VG%20Speed/VGSpeed-v2.7.apk",
   "size": 140992,
-  "sha256": "5b9c26ea4e05b79efae4d9f1cce9987d3a11bb2d2876bbf5c58375469d379d29",
-  "notes": "Hai Vage! 🎉 Mulai versi ini, setelah update selesai dan VG Speed pertama kali dibuka, Ganmo akan muncul sekali untuk menjelaskan apa saja yang baru — seperti popup ini. Jadi tidak perlu menebak-nebak lagi setelah update 😺\n\nFitur update yang sudah ada:\n• Popup update otomatis bermaskot Ganmo dari GitHub saat aplikasi dibuka / kembali online\n• Tombol Cek Update di Pengaturan untuk memeriksa versi terbaru kapan saja\n• File update tersimpan rapi di Download/VG Speed/Update\n• Kalau file update sudah terunduh, langsung install — tidak unduh ulang, hemat kuota 📦\n• Folder update dibersihkan otomatis dari versi lama, jadi tidak menumpuk\n\nSelamat mencoba, Vage! 💖"
+  "sha256": "8bd2932026adb659e38868afbd1eca5c8890b33a7a2e17030e9b7b70ba9e0ca0",
+  "notes": "Hai Vage! 🎉 Popup update dan changelog sekarang diperbaiki: tingginya dibatasi, isi catatan rilis bisa di-scroll di dalam kotak pastel, dan tombolnya selalu kelihatan menempel di bawah. Jadi tidak ada lagi tombol yang hilang ke bawah layar 😺\n\n• Gambar Ganmo diperkecil secukupnya supaya ruangnya cukup\n• Judul dan tombol tetap terlihat saat catatan digulir\n• Berlaku untuk popup update maupun popup setelah update\n\nSelamat mencoba, Vage! 💖"
 }

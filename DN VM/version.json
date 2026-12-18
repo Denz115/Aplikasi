@@ -1,1 +1,9 @@
-{"version":"1.29","versionCode":30,"file":"DNVM-v1.29.apk","url":"https://raw.githubusercontent.com/Denz115/Aplikasi/main/DN%20VM/DNVM-v1.29.apk","size":136357,"sha256":"dcdd18bf49a9ea18e8b99e573ebe8945ae18d67aa9534aa409e4ceb6408da00d","notes":"Mulai v1.29, setiap selesai update dan aplikasi pertama kali dibuka, Ganmo akan menyambutmu dengan popup changelog seperti ini yang menjelaskan apa saja yang baru — hanya muncul sekali per versi baru, buka berikutnya langsung normal seperti biasa. Jadi kamu nggak perlu menebak-nebak lagi! 💖\n\nSekalian pengingat fitur update yang sudah ada:\n• 🔔 Popup update otomatis Ganmo dari GitHub kalau ada versi baru.\n• 🔄 Kartu Cek Update paling atas di Pengaturan, gradasi glassmorphism mengikuti tema.\n• 📁 File update tersimpan rapi di Download/DN VM/Update.\n• 📦 Sudah terunduh? Tidak unduh ulang, langsung install — hemat kuota.\n• 🧹 Folder update dibersihkan dari versi lama, hanya file terakhir yang disimpan."}
+{
+  "version": "1.30",
+  "versionCode": 31,
+  "file": "DNVM-v1.30.apk",
+  "url": "https://raw.githubusercontent.com/Denz115/Aplikasi/main/DN%20VM/DNVM-v1.30.apk",
+  "size": 136357,
+  "sha256": "1431a4f3597299096c2f10057f3a4516d66ffb75c50402df274f19eea42542c2",
+  "notes": "Hai Vage! 🎉 Popup update dan changelog sekarang diperbaiki: tingginya dibatasi, isi catatan rilis bisa di-scroll di dalam kotak pastel, dan tombolnya selalu kelihatan menempel di bawah. Jadi tidak ada lagi tombol yang hilang ke bawah layar 😺\n\n• Gambar Ganmo diperkecil secukupnya supaya ruangnya cukup\n• Judul dan tombol tetap terlihat saat catatan digulir\n• Berlaku untuk popup update maupun popup setelah update\n\nSelamat mencoba, Vage! 💖"
+}
