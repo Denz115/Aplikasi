@@ -1,1 +1,9 @@
-{"version":"2.5","versionCode":7,"file":"VGSpeed-v2.5.apk","url":"https://raw.githubusercontent.com/Denz115/Aplikasi/main/VG%20Speed/VGSpeed-v2.5.apk","size":136896,"sha256":"d5120a41b815a6c3941386e38e7d37b5fd5512e17937030d8188bba304a81b54","notes":"Update makin hemat: kalau file update sudah terunduh, tidak unduh ulang, langsung install. Folder update juga dibersihkan dari versi lama."}
+{
+  "version": "2.6",
+  "versionCode": 8,
+  "file": "VGSpeed-v2.6.apk",
+  "url": "https://raw.githubusercontent.com/Denz115/Aplikasi/main/VG%20Speed/VGSpeed-v2.6.apk",
+  "size": 140992,
+  "sha256": "5b9c26ea4e05b79efae4d9f1cce9987d3a11bb2d2876bbf5c58375469d379d29",
+  "notes": "Hai Vage! 🎉 Mulai versi ini, setelah update selesai dan VG Speed pertama kali dibuka, Ganmo akan muncul sekali untuk menjelaskan apa saja yang baru — seperti popup ini. Jadi tidak perlu menebak-nebak lagi setelah update 😺\n\nFitur update yang sudah ada:\n• Popup update otomatis bermaskot Ganmo dari GitHub saat aplikasi dibuka / kembali online\n• Tombol Cek Update di Pengaturan untuk memeriksa versi terbaru kapan saja\n• File update tersimpan rapi di Download/VG Speed/Update\n• Kalau file update sudah terunduh, langsung install — tidak unduh ulang, hemat kuota 📦\n• Folder update dibersihkan otomatis dari versi lama, jadi tidak menumpuk\n\nSelamat mencoba, Vage! 💖"
+}
