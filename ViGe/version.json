@@ -1,9 +1,9 @@
 {
-  "version": "1.52",
-  "versionCode": 53,
-  "file": "ViGe-v1.52.apk",
-  "url": "https://raw.githubusercontent.com/Denz115/Aplikasi/main/ViGe/ViGe-v1.52.apk",
+  "version": "1.53",
+  "versionCode": 54,
+  "file": "ViGe-v1.53.apk",
+  "url": "https://raw.githubusercontent.com/Denz115/Aplikasi/main/ViGe/ViGe-v1.53.apk",
   "size": 140353,
-  "sha256": "92ce65a11ab56ff9c0003a5f4946a54b4563e147c919c8190fd16449d04d24f4",
-  "notes": "Hai Vage! 🎉 ViGe v1.52 datang dengan dua tema gradasi baru dan popup yang lebih ringkas 😺\n\n• Tema gradasi cyan baru: biru cyan segar berpadu hijau mint\n• Tema gradasi magenta baru: magenta menyala berpadu ungu\n• Pilih di Pengaturan → Warna tema, seluruh warna aplikasi langsung mengikuti\n• Popup update dan popup setelah update sekarang tanpa gambar maskot, lebih ringkas dan tombolnya makin gampang dijangkau\n\nSelamat mencoba, Vage! 🎵"
+  "sha256": "2195c9e1ff5c169daa92e0093a78a4b40f3b89022a12efecc107772cbc72a85f",
+  "notes": "Hai Vage! 🎉 Koreksi warna nih, maaf ya kemarin salah tangkap 🤣\n\n• Maksudmu gradasi cyan ke magenta dalam SATU tema, bukan dua tema terpisah — sekarang sudah dibetulkan\n• Satu bulatan tema baru: cyan menyala mengalir ke magenta, mencolok dan segar\n• Pilih di Pengaturan → Warna tema, seluruh warna aplikasi langsung mengikuti gradasi cyan-magenta\n• Popup update dan popup setelah update tetap ringkas tanpa gambar maskot\n\nSelamat mencoba, Vage! 🎵"
 }
