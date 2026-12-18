@@ -1,9 +1,1 @@
-{
-  "version": "2.7",
-  "versionCode": 9,
-  "file": "VGSpeed-v2.7.apk",
-  "url": "https://raw.githubusercontent.com/Denz115/Aplikasi/main/VG%20Speed/VGSpeed-v2.7.apk",
-  "size": 140992,
-  "sha256": "8bd2932026adb659e38868afbd1eca5c8890b33a7a2e17030e9b7b70ba9e0ca0",
-  "notes": "Hai Vage! 🎉 Popup update dan changelog sekarang diperbaiki: tingginya dibatasi, isi catatan rilis bisa di-scroll di dalam kotak pastel, dan tombolnya selalu kelihatan menempel di bawah. Jadi tidak ada lagi tombol yang hilang ke bawah layar 😺\n\n• Gambar Ganmo diperkecil secukupnya supaya ruangnya cukup\n• Judul dan tombol tetap terlihat saat catatan digulir\n• Berlaku untuk popup update maupun popup setelah update\n\nSelamat mencoba, Vage! 💖"
-}
+{"file":"VGSpeed-v2.8.apk","notes":"Hai Vage! 🎉 Ini update kecil khusus buat uji folder update. Setelah update ini selesai diunduh, file-nya tersimpan rapi di Download/VG Speed/Update — foldernya dibuat otomatis, tidak perlu bikin manual 😺\n\n• Cek folder Download, harusnya sekarang ada folder VG Speed\n• Di dalamnya ada folder Update berisi file VGSpeed-v2.8.apk\n• File tetap ada setelah install, tidak dihapus otomatis\n\nSelamat mencoba, Vage! 💖","sha256":"9bc144c7eb86847537d5f22d95cc53dcbe78fc0a83d97c3f7a397ccdcc7771d5","size":140992,"url":"https://raw.githubusercontent.com/Denz115/Aplikasi/main/VG%20Speed/VGSpeed-v2.8.apk","version":"2.8","versionCode":10}
