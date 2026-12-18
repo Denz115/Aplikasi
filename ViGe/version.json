@@ -1,9 +1,9 @@
 {
-  "version": "1.50",
-  "versionCode": 51,
-  "file": "ViGe-v1.50.apk",
-  "url": "https://raw.githubusercontent.com/Denz115/Aplikasi/main/ViGe/ViGe-v1.50.apk",
+  "version": "1.51",
+  "versionCode": 52,
+  "file": "ViGe-v1.51.apk",
+  "url": "https://raw.githubusercontent.com/Denz115/Aplikasi/main/ViGe/ViGe-v1.51.apk",
   "size": 165014,
-  "sha256": "437e078c06f1417dc8f2e2c1ffc7a94a296f4383801dc95da65ffeb6f8235bee",
-  "notes": "Hai Vage! 🎉 ViGe sekarang bisa update sendiri dari GitHub, sama seperti VG Speed dan DN VM 😺\n\n• Kalau ada versi baru, Ganmo muncul ngasih tahu — tinggal ketuk Update Yuk\n• Kartu 🔄 Update Aplikasi ada di paling atas Pengaturan, mengikuti warna tema ViGe kamu\n• File update tersimpan rapi di Download/ViGe/Update dan tetap ada setelah install\n• Kalau file-nya sudah terunduh, ViGe langsung install tanpa unduh ulang, hemat kuota\n• Setelah update, Ganmo kasih tahu apa saja yang baru\n\nCatatan: v1.50 ini install manual sekali ya, karena v1.49 belum punya fitur update. Setelah ini, update berikutnya otomatis dari dalam aplikasi 💖\n\nSelamat mencoba, Vage! 🎵"
+  "sha256": "dc2154937842b814c6d1eb604350025c6284670a6c71f1eaaa82ab6b2322f34d",
+  "notes": "Hai Vage! 🎉 Maaf ya, v1.50 kemarin force close. Sudah ketemu penyebabnya dan diperbaiki di v1.51 ini 😺\n\n• Penyebabnya: saat aplikasi dibuka, cek update otomatis menyentuh tombol Cek Update di Pengaturan yang belum dibuat (Pengaturan ViGe berupa dialog), jadi aplikasi crash begitu hasil cek update datang\n• Sekarang tombol itu hanya disentuh bila Pengaturan sudah dibuka, dan jalur cek update/changelog saat aplikasi dibuka dilindungi agar tidak bisa bikin crash lagi\n• Fitur update tetap sama: popup Ganmo dari GitHub, kartu Update Aplikasi di paling atas Pengaturan, file tersimpan di Download/ViGe/Update\n\nSelamat mencoba lagi, Vage! 🎵"
 }
