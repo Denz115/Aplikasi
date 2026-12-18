@@ -1,9 +1,9 @@
 {
-  "version": "1.51",
-  "versionCode": 52,
-  "file": "ViGe-v1.51.apk",
-  "url": "https://raw.githubusercontent.com/Denz115/Aplikasi/main/ViGe/ViGe-v1.51.apk",
-  "size": 165014,
-  "sha256": "dc2154937842b814c6d1eb604350025c6284670a6c71f1eaaa82ab6b2322f34d",
-  "notes": "Hai Vage! 🎉 Maaf ya, v1.50 kemarin force close. Sudah ketemu penyebabnya dan diperbaiki di v1.51 ini 😺\n\n• Penyebabnya: saat aplikasi dibuka, cek update otomatis menyentuh tombol Cek Update di Pengaturan yang belum dibuat (Pengaturan ViGe berupa dialog), jadi aplikasi crash begitu hasil cek update datang\n• Sekarang tombol itu hanya disentuh bila Pengaturan sudah dibuka, dan jalur cek update/changelog saat aplikasi dibuka dilindungi agar tidak bisa bikin crash lagi\n• Fitur update tetap sama: popup Ganmo dari GitHub, kartu Update Aplikasi di paling atas Pengaturan, file tersimpan di Download/ViGe/Update\n\nSelamat mencoba lagi, Vage! 🎵"
+  "version": "1.52",
+  "versionCode": 53,
+  "file": "ViGe-v1.52.apk",
+  "url": "https://raw.githubusercontent.com/Denz115/Aplikasi/main/ViGe/ViGe-v1.52.apk",
+  "size": 140353,
+  "sha256": "92ce65a11ab56ff9c0003a5f4946a54b4563e147c919c8190fd16449d04d24f4",
+  "notes": "Hai Vage! 🎉 ViGe v1.52 datang dengan dua tema gradasi baru dan popup yang lebih ringkas 😺\n\n• Tema gradasi cyan baru: biru cyan segar berpadu hijau mint\n• Tema gradasi magenta baru: magenta menyala berpadu ungu\n• Pilih di Pengaturan → Warna tema, seluruh warna aplikasi langsung mengikuti\n• Popup update dan popup setelah update sekarang tanpa gambar maskot, lebih ringkas dan tombolnya makin gampang dijangkau\n\nSelamat mencoba, Vage! 🎵"
 }
