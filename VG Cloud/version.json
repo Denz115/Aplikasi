@@ -1,9 +1,9 @@
 {
-  "version": "1.10",
-  "versionCode": 11,
-  "file": "VGCloud-v1.10.apk",
-  "url": "https://raw.githubusercontent.com/Denz115/Aplikasi/main/VG%20Cloud/VGCloud-v1.10.apk",
-  "size": 10389223,
-  "sha256": "8a2649629138536011eb9d34c30a33a1a1c9b0fe763e8ffb318ad24a9e3986c4",
-  "notes": "Index sekarang cukup satu 😺\n\n• Channel VG Cloud tidak lagi ramai index.json baru dan sematan berulang setiap upload: index folder cukup satu pesan tersemat yang isinya diperbarui di tempat.\n• Index lama yang sudah terlanjur banyak dibersihkan otomatis, menyisakan satu index tersemat.\n• File-filemu di channel tidak disentuh, dan pemulihan indeks dari pesan tersemat tetap bekerja 💖"
+  "version": "1.11",
+  "versionCode": 12,
+  "file": "VGCloud-v1.11.apk",
+  "url": "https://raw.githubusercontent.com/Denz115/Aplikasi/main/VG%20Cloud/VGCloud-v1.11.apk",
+  "size": 10393319,
+  "sha256": "232af494adfa6a851b2feb5cdfcb019d246d2c9e00eb635a11e42e0751ff6a10",
+  "notes": "Hapus sekarang dua arah 😺\n\n• Hapus Permanen dari Sampah VG Cloud ikut menghapus file aslinya di channel privat Telegram, permanen dan tidak bisa dipulihkan. Pindah ke Sampah tetap lunak, file di Telegram belum dihapus.\n• Sebaliknya, file yang kamu hapus langsung di Telegram entrinya hilang otomatis dari VG Cloud saat aplikasi dibuka atau kembali ke aplikasi.\n• Kalau penghapusan di Telegram gagal (misalnya offline), entri VG Cloud tidak dihapus diam-diam: kamu diberi tahu dan bisa coba lagi 💖"
 }
