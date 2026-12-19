@@ -1,9 +1,9 @@
 {
-  "version": "1.8",
-  "versionCode": 9,
-  "file": "VGCloud-v1.8.apk",
-  "url": "https://raw.githubusercontent.com/Denz115/Aplikasi/main/VG%20Cloud/VGCloud-v1.8.apk",
+  "version": "1.9",
+  "versionCode": 10,
+  "file": "VGCloud-v1.9.apk",
+  "url": "https://raw.githubusercontent.com/Denz115/Aplikasi/main/VG%20Cloud/VGCloud-v1.9.apk",
   "size": 10385127,
-  "sha256": "45726e4b209ddb5ad3d2f011f9a9f5b2a4728eebf9cb30cff0691e6159d964fb",
-  "notes": "Perbaikan upload gagal 😺\n\n• Jalur hemat ruang tetap dicoba dulu. Bila ditolak, otomatis fallback ke salinan sementara per potongan maksimal 200 MB yang dihapus segera setelah bagiannya terupload, jadi ruang sementara tidak pernah sebesar seluruh file.\n• File yang kemarin statusnya gagal: ketuk ⋮ lalu Upload ke Telegram, retry-nya sudah memakai jalur fallback baru ini.\n• Penyebab gagal terakhir sekarang tersimpan dan bisa dilihat di menu ⋮ lewat \"Lihat error terakhir\", jadi bisa di-screenshot.\n• Upload yang macet tanpa progres sekarang dibatalkan dengan pesan jelas, tidak diam selamanya.\n• Verifikasi anti-korup tetap: hash SHA-256 dan ukuran di Telegram harus sama persis sebelum file ditandai tersimpan 💖"
+  "sha256": "ebf2ff2a2f46f9a2c197216debe23f89c2e02c4d5e9c8e789a2e5afb06c380cf",
+  "notes": "Mode hemat dicoba lagi + tombol retry kelihatan 😺\n\n• Upload sekarang mencoba lagi mode hemat ruang dengan cara baru (proxy file descriptor): file dibaca langsung dari aslinya tanpa salinan, panel upload menampilkannya sebagai \"Mode hemat ruang\".\n• Bila mode hemat tetap ditolak di HP-mu, otomatis balik ke cara v1.8 yang sudah terbukti bisa, tapi salinan sementaranya per potongan maksimal 100 MB dan dihapus per potongan.\n• File yang statusnya gagal: ketuk ⋮, tombol \"🔁 Coba upload lagi\" sekarang di paling atas menu, dan menu titik tiga bisa digulir 💖"
 }
