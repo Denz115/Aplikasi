@@ -1,9 +1,9 @@
 {
-  "version": "1.6",
-  "versionCode": 7,
-  "file": "VGCloud-v1.6.apk",
-  "url": "https://raw.githubusercontent.com/Denz115/Aplikasi/main/VG%20Cloud/VGCloud-v1.6.apk",
+  "version": "1.7",
+  "versionCode": 8,
+  "file": "VGCloud-v1.7.apk",
+  "url": "https://raw.githubusercontent.com/Denz115/Aplikasi/main/VG%20Cloud/VGCloud-v1.7.apk",
   "size": 10381031,
-  "sha256": "7ebda96128b8b386e30bf02fc579dff7bb2db9e0fa4b9f17764cb15f89633cd9",
-  "notes": "Pengaturan sekarang dibagi dua biar rapi 😺\n\n• 👤 Pengaturan Akun — khusus akun Telegram: login nomor HP + kode + verifikasi 2 langkah, api_id/api_hash, bot, channel VG Cloud, cadangkan/pulihkan indeks, migrasi, dan keluar.\n• ⚙ Pengaturan Biasa — Update Aplikasi dan Penyimpanan & Cache (Hapus Cache tetap di sini, thumbnail tetap aman).\n• 🔄 Update otomatis dari GitHub seperti aplikasi VG lain: ada popup Ganmo kalau versi baru keluar, file update tersimpan di Download/VG Cloud/Update, dan yang sudah terunduh utuh langsung bisa install tanpa unduh ulang.\n\nSesi login, channel, folder, dan file kamu tidak berubah sama sekali 💖"
+  "sha256": "eefafd483eaa63c3f95ff68762ae140c6769e66e3bdb9c26d44c3901c2876b88",
+  "notes": "Tampilan VG Cloud sekarang mengikuti gaya UI yang kamu suka 😺\n\n• Header ringkas, chip tab putih berborder, dan folder/file tampil sebagai grid tile 3 kolom dengan thumbnail, bintang, dan tombol titik tiga bundar.\n• Menu tambah dan menu file jadi bottom sheet, panel upload melayang di kiri bawah, pratinjau foto dengan bar atas-bawah translusen.\n• Warna tetap tema ViGe gradasi cyan ke magenta, nama tetap VG Cloud.\n• Yang berubah hanya tampilannya: login Telegram, channel privat VG Cloud, folder, upload hemat ruang, verifikasi hash, Hapus Cache, thumbnail, dan update GitHub tetap sistem punyamu, tidak berubah sama sekali 💖"
 }
