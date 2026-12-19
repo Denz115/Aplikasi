@@ -1,9 +1,9 @@
 {
-  "version": "1.7",
-  "versionCode": 8,
-  "file": "VGCloud-v1.7.apk",
-  "url": "https://raw.githubusercontent.com/Denz115/Aplikasi/main/VG%20Cloud/VGCloud-v1.7.apk",
-  "size": 10381031,
-  "sha256": "eefafd483eaa63c3f95ff68762ae140c6769e66e3bdb9c26d44c3901c2876b88",
-  "notes": "Tampilan VG Cloud sekarang mengikuti gaya UI yang kamu suka 😺\n\n• Header ringkas, chip tab putih berborder, dan folder/file tampil sebagai grid tile 3 kolom dengan thumbnail, bintang, dan tombol titik tiga bundar.\n• Menu tambah dan menu file jadi bottom sheet, panel upload melayang di kiri bawah, pratinjau foto dengan bar atas-bawah translusen.\n• Warna tetap tema ViGe gradasi cyan ke magenta, nama tetap VG Cloud.\n• Yang berubah hanya tampilannya: login Telegram, channel privat VG Cloud, folder, upload hemat ruang, verifikasi hash, Hapus Cache, thumbnail, dan update GitHub tetap sistem punyamu, tidak berubah sama sekali 💖"
+  "version": "1.8",
+  "versionCode": 9,
+  "file": "VGCloud-v1.8.apk",
+  "url": "https://raw.githubusercontent.com/Denz115/Aplikasi/main/VG%20Cloud/VGCloud-v1.8.apk",
+  "size": 10385127,
+  "sha256": "45726e4b209ddb5ad3d2f011f9a9f5b2a4728eebf9cb30cff0691e6159d964fb",
+  "notes": "Perbaikan upload gagal 😺\n\n• Jalur hemat ruang tetap dicoba dulu. Bila ditolak, otomatis fallback ke salinan sementara per potongan maksimal 200 MB yang dihapus segera setelah bagiannya terupload, jadi ruang sementara tidak pernah sebesar seluruh file.\n• File yang kemarin statusnya gagal: ketuk ⋮ lalu Upload ke Telegram, retry-nya sudah memakai jalur fallback baru ini.\n• Penyebab gagal terakhir sekarang tersimpan dan bisa dilihat di menu ⋮ lewat \"Lihat error terakhir\", jadi bisa di-screenshot.\n• Upload yang macet tanpa progres sekarang dibatalkan dengan pesan jelas, tidak diam selamanya.\n• Verifikasi anti-korup tetap: hash SHA-256 dan ukuran di Telegram harus sama persis sebelum file ditandai tersimpan 💖"
 }
