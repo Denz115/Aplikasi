@@ -1,9 +1,9 @@
 {
-  "version": "1.21",
-  "versionCode": 22,
-  "file": "VGCloud-v1.21.apk",
-  "url": "https://raw.githubusercontent.com/Denz115/Aplikasi/main/VG%20Cloud/VGCloud-v1.21.apk",
+  "version": "1.22",
+  "versionCode": 23,
+  "file": "VGCloud-v1.22.apk",
+  "url": "https://raw.githubusercontent.com/Denz115/Aplikasi/main/VG%20Cloud/VGCloud-v1.22.apk",
   "size": 10430091,
-  "sha256": "c0ccd662243e64f9a074b0733648a492bd819a32b3a125a3c2978ab2658c85e7",
-  "notes": "Perbaikan 3 bug + fitur baru 😺\n\n• Bar upload/download real-time, bergerak halus tiap 200ms\n• Jeda benar-benar menghentikan transfer, Lanjutkan meneruskan\n• File yang masih terupload di Sampah bisa dihapus permanen\n• Baru: Pengaturan Biasa ada \"Hapus otomatis sampah dalam\" (Mati/1/3/7/30 hari)\n\nUpdate otomatis normal."
+  "sha256": "eee14e3bd64bebc88b6b46086feb4d1b7f0842372da8f9b6d41187c27c0360a0",
+  "notes": "Perbaikan force close v1.21 😺\n\n• Bug register di menu Hapus otomatis sampah (showTrashAutoMenu) yang bikin force close diperbaiki\n• Diverifikasi dengan ART verifier asli (dex2oat verify): error v1.21 terbukti muncul, di v1.22 bersih\n• Checker tipe register baru: 11.204 method, 0 pelanggaran\n\nUpdate otomatis normal."
 }
