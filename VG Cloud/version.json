@@ -1,9 +1,9 @@
 {
-  "version": "1.15",
-  "versionCode": 16,
-  "file": "VGCloud-v1.15.apk",
-  "url": "https://raw.githubusercontent.com/Denz115/Aplikasi/main/VG%20Cloud/VGCloud-v1.15.apk",
+  "version": "1.16",
+  "versionCode": 17,
+  "file": "VGCloud-v1.16.apk",
+  "url": "https://raw.githubusercontent.com/Denz115/Aplikasi/main/VG%20Cloud/VGCloud-v1.16.apk",
   "size": 10425995,
-  "sha256": "3c5b23647eb884a613c7d02890891c721bbff2640485a7ec391604e362242d4d",
-  "notes": "Folder upload otomatis + Mode Backup 😺\n\n• Upload video sekarang otomatis masuk folder Video, foto ke Foto, musik ke Musik, dan seterusnya, di mana pun kamu upload\n• Di Pengaturan Biasa ada switch Mode Backup: Mode Hemat memecah file per 100 MB, Mode Normal mengupload file utuh\n• Keterangan mode ada di popup ikon ⓘ, tampilan pengaturan tetap bersih\n• File di atas ±1,9 GB tetap dipecah per 100 MB karena batas Telegram\n\nUpdate otomatis normal."
+  "sha256": "8ba2700ef687840526445ec7c722036ac32ce790c261a14dd5e415a96d5eac1e",
+  "notes": "File lama dirapikan + thumbnail otomatis 😺\n\n• Video lama yang nyangkut di folder Foto otomatis pindah ke folder Video, begitu juga jenis file lain ke foldernya masing-masing\n• Thumbnail otomatis muncul lagi saat data/sinyal kembali, tidak perlu klik file satu-satu\n\nUpdate otomatis normal."
 }
