@@ -1,9 +1,9 @@
 {
-  "version": "1.11",
-  "versionCode": 12,
-  "file": "VGCloud-v1.11.apk",
-  "url": "https://raw.githubusercontent.com/Denz115/Aplikasi/main/VG%20Cloud/VGCloud-v1.11.apk",
-  "size": 10393319,
-  "sha256": "232af494adfa6a851b2feb5cdfcb019d246d2c9e00eb635a11e42e0751ff6a10",
-  "notes": "Hapus sekarang dua arah 😺\n\n• Hapus Permanen dari Sampah VG Cloud ikut menghapus file aslinya di channel privat Telegram, permanen dan tidak bisa dipulihkan. Pindah ke Sampah tetap lunak, file di Telegram belum dihapus.\n• Sebaliknya, file yang kamu hapus langsung di Telegram entrinya hilang otomatis dari VG Cloud saat aplikasi dibuka atau kembali ke aplikasi.\n• Kalau penghapusan di Telegram gagal (misalnya offline), entri VG Cloud tidak dihapus diam-diam: kamu diberi tahu dan bisa coba lagi 💖"
+  "version": "1.13",
+  "versionCode": 14,
+  "file": "VGCloud-v1.13.apk",
+  "url": "https://raw.githubusercontent.com/Denz115/Aplikasi/main/VG%20Cloud/VGCloud-v1.13.apk",
+  "size": 10421899,
+  "sha256": "cf83426cc22b880bdcef6e19bb4fae332d8ac1ecb3976b5ee2c2d2647822f504",
+  "notes": "Keterangan cache sekarang rapi 😺\n\n• Di Pengaturan Biasa, judul Penyimpanan & Cache sekarang punya ikon ⓘ di sampingnya\n• Ketuk ⓘ untuk melihat keterangan lengkap soal cache dan folder Download/VG Cloud dalam popup\n• Keterangan panjang tidak lagi memenuhi layar\n\nPENTING: sekali ini saja uninstall VG Cloud versi lama lalu install v1.13 manual dan login lagi, karena kunci tanda tangan aplikasi diganti. Update berikutnya otomatis dari dalam aplikasi."
 }
