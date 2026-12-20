@@ -1,9 +1,9 @@
 {
-  "version": "1.18",
-  "versionCode": 19,
-  "file": "VGCloud-v1.18.apk",
-  "url": "https://raw.githubusercontent.com/Denz115/Aplikasi/main/VG%20Cloud/VGCloud-v1.18.apk",
-  "size": 10425995,
-  "sha256": "e0327a247d32e4af59b14f4ebc52833f48246f4c57a889c14a6076607d61d018",
-  "notes": "Progress halus + tombol kembali rapi 😺\n\n• Progress upload/download bergerak halus real-time, persen naik bertahap tidak loncat, lengkap MB terkirim/total dan kecepatan\n• Di dalam folder tekan kembali balik ke daftar folder, tidak keluar aplikasi\n• Semua perbaikan v1.17 tetap ada\n\nUpdate otomatis normal."
+  "version": "1.19",
+  "versionCode": 20,
+  "file": "VGCloud-v1.19.apk",
+  "url": "https://raw.githubusercontent.com/Denz115/Aplikasi/main/VG%20Cloud/VGCloud-v1.19.apk",
+  "size": 10430091,
+  "sha256": "dd77b735fa7498d4fcbf1a9b986ad65915ae87a6794a8a848cb5428b1c4ea66a",
+  "notes": "Cadangan indeks vgcloud-index.json dipastikan terkirim 😺\n\n• Setelah upload, cadangan indeks ke channel tidak lagi gagal diam-diam: kalau gagal ada pemberitahuan dan dicoba ulang kirim baru\n• Saat aplikasi dibuka, indeks lokal yang belum terkonfirmasi dicadangkan otomatis (indeks kosong tidak dibackup)\n• Cleanup indeks lama tidak menghapus pesan indeks terbaru\n• Progress halus dan tombol kembali v1.18 tetap ada\n\nUpdate otomatis normal."
 }
