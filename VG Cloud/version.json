@@ -1,9 +1,9 @@
 {
-  "version": "1.19",
-  "versionCode": 20,
-  "file": "VGCloud-v1.19.apk",
-  "url": "https://raw.githubusercontent.com/Denz115/Aplikasi/main/VG%20Cloud/VGCloud-v1.19.apk",
+  "version": "1.20",
+  "versionCode": 21,
+  "file": "VGCloud-v1.20.apk",
+  "url": "https://raw.githubusercontent.com/Denz115/Aplikasi/main/VG%20Cloud/VGCloud-v1.20.apk",
   "size": 10430091,
-  "sha256": "dd77b735fa7498d4fcbf1a9b986ad65915ae87a6794a8a848cb5428b1c4ea66a",
-  "notes": "Cadangan indeks vgcloud-index.json dipastikan terkirim 😺\n\n• Setelah upload, cadangan indeks ke channel tidak lagi gagal diam-diam: kalau gagal ada pemberitahuan dan dicoba ulang kirim baru\n• Saat aplikasi dibuka, indeks lokal yang belum terkonfirmasi dicadangkan otomatis (indeks kosong tidak dibackup)\n• Cleanup indeks lama tidak menghapus pesan indeks terbaru\n• Progress halus dan tombol kembali v1.18 tetap ada\n\nUpdate otomatis normal."
+  "sha256": "b6d4d7ad1f6e56240ea77f2b6c4e33af35d24cd35c289240a4e0dd297cc775a4",
+  "notes": "Perbaikan force close + audit tim menyeluruh 😺\n\n• Bug register progress (showProg) yang bikin force close diperbaiki\n• Seluruh 11.184 method diaudit register lebar long/double dengan alat verifikasi baru: 0 pelanggaran\n• Callback jaringan terdaftar sejak aplikasi dibuka, thumbnail muat ulang saat data kembali\n• Pengaman crash startup tambahan\n\nUpdate otomatis normal."
 }
