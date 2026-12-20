@@ -1,9 +1,9 @@
 {
-  "version": "1.20",
-  "versionCode": 21,
-  "file": "VGCloud-v1.20.apk",
-  "url": "https://raw.githubusercontent.com/Denz115/Aplikasi/main/VG%20Cloud/VGCloud-v1.20.apk",
+  "version": "1.21",
+  "versionCode": 22,
+  "file": "VGCloud-v1.21.apk",
+  "url": "https://raw.githubusercontent.com/Denz115/Aplikasi/main/VG%20Cloud/VGCloud-v1.21.apk",
   "size": 10430091,
-  "sha256": "b6d4d7ad1f6e56240ea77f2b6c4e33af35d24cd35c289240a4e0dd297cc775a4",
-  "notes": "Perbaikan force close + audit tim menyeluruh 😺\n\n• Bug register progress (showProg) yang bikin force close diperbaiki\n• Seluruh 11.184 method diaudit register lebar long/double dengan alat verifikasi baru: 0 pelanggaran\n• Callback jaringan terdaftar sejak aplikasi dibuka, thumbnail muat ulang saat data kembali\n• Pengaman crash startup tambahan\n\nUpdate otomatis normal."
+  "sha256": "c0ccd662243e64f9a074b0733648a492bd819a32b3a125a3c2978ab2658c85e7",
+  "notes": "Perbaikan 3 bug + fitur baru 😺\n\n• Bar upload/download real-time, bergerak halus tiap 200ms\n• Jeda benar-benar menghentikan transfer, Lanjutkan meneruskan\n• File yang masih terupload di Sampah bisa dihapus permanen\n• Baru: Pengaturan Biasa ada \"Hapus otomatis sampah dalam\" (Mati/1/3/7/30 hari)\n\nUpdate otomatis normal."
 }
