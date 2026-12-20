@@ -1,9 +1,9 @@
 {
-  "version": "1.17",
-  "versionCode": 18,
-  "file": "VGCloud-v1.17.apk",
-  "url": "https://raw.githubusercontent.com/Denz115/Aplikasi/main/VG%20Cloud/VGCloud-v1.17.apk",
+  "version": "1.18",
+  "versionCode": 19,
+  "file": "VGCloud-v1.18.apk",
+  "url": "https://raw.githubusercontent.com/Denz115/Aplikasi/main/VG%20Cloud/VGCloud-v1.18.apk",
   "size": 10425995,
-  "sha256": "cf9471f405e46325e9b90754edcd907d0b8aa66e30b7b1caefb633d3cb4c3005",
-  "notes": "Perbaikan force close + bersih-bersih file update 😺\n\n• Aplikasi tidak lagi force close saat dibuka (perbaikan register onNetworkBack)\n• File APK update versi lama di folder Download/VG Cloud/Update dihapus otomatis, yang tersimpan hanya versi terbaru\n• Semua perbaikan v1.16 tetap ada: file lama rapi ke folder kategorinya + thumbnail otomatis saat data kembali\n\nUpdate otomatis normal."
+  "sha256": "e0327a247d32e4af59b14f4ebc52833f48246f4c57a889c14a6076607d61d018",
+  "notes": "Progress halus + tombol kembali rapi 😺\n\n• Progress upload/download bergerak halus real-time, persen naik bertahap tidak loncat, lengkap MB terkirim/total dan kecepatan\n• Di dalam folder tekan kembali balik ke daftar folder, tidak keluar aplikasi\n• Semua perbaikan v1.17 tetap ada\n\nUpdate otomatis normal."
 }
