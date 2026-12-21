@@ -1,9 +1,9 @@
 {
-  "version": "1.31",
-  "versionCode": 32,
-  "file": "VGCloud-v1.31.apk",
-  "url": "https://raw.githubusercontent.com/Denz115/Aplikasi/main/VG%20Cloud/VGCloud-v1.31.apk",
+  "version": "1.32",
+  "versionCode": 33,
+  "file": "VGCloud-v1.32.apk",
+  "url": "https://raw.githubusercontent.com/Denz115/Aplikasi/main/VG%20Cloud/VGCloud-v1.32.apk",
   "size": 10458844,
-  "sha256": "1c1e7ea7a77535f9839c67f5a1f1d1376683892323cda52ad0c6e00fe9c0c83b",
-  "notes": "Popup update muncul saat aplikasi dibuka, popup selesai update rapi tanpa gambar, persen upload/download real-time."
+  "sha256": "211335203729467d83728339055243ebcde067accb01a1a718ca8026ffa03bf2",
+  "notes": "Popup update dan popup selesai update rapi tanpa gambar, catatan terbaca, tombol lebar normal paling bawah, tinggi popup mengikuti isi."
 }
