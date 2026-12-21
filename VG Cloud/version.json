@@ -1,9 +1,9 @@
 {
-  "version": "1.23",
-  "versionCode": 24,
-  "file": "VGCloud-v1.23.apk",
-  "url": "https://raw.githubusercontent.com/Denz115/Aplikasi/main/VG%20Cloud/VGCloud-v1.23.apk",
-  "size": 10430091,
-  "sha256": "2d0d1f7b1fb887d6a91e9a49687613b13e662b6476ec07e8309363cc418b7838",
-  "notes": "Tampilan gradient glassmorphism 😺\n\n• Latar gradasi lembut pink-lavender-teal mengikuti tema VG Cloud\n• Kartu dan kapsul kaca semi-transparan dengan border terang dan bayangan lembut\n• Tombol dropdown Hapus otomatis sampah gradasi teal-biru, teks putih bold terbaca\n• Menu pilihan terpilih gradasi teal + centang, pilihan lain kapsul kaca teks gelap\n• Tidak ada lagi teks putih di latar terang\n\nUpdate otomatis normal."
+  "version": "1.24",
+  "versionCode": 25,
+  "file": "VGCloud-v1.24.apk",
+  "url": "https://raw.githubusercontent.com/Denz115/Aplikasi/main/VG%20Cloud/VGCloud-v1.24.apk",
+  "size": 10438283,
+  "sha256": "99744738eeeabda4f20c04df57c4ded095f590e5e6ffcdf0dc7ec250468ae0f6",
+  "notes": "Ganti akun Telegram di Pengaturan > Akun 😺\n\n• Daftar akun Telegram tersimpan, akun aktif ditandai ✓\n• Ketuk akun lain untuk ganti tanpa kode verifikasi lagi\n• Tambah akun baru cukup login sekali dengan kode verifikasi\n• Sesi dan indeks file tiap akun terpisah, tidak tercampur\n• Akun yang sekarang login tetap utuh, tanpa login ulang\n\nUpdate otomatis normal."
 }
