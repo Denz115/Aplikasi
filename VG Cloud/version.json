@@ -1,9 +1,9 @@
 {
-  "version": "1.29",
-  "versionCode": 30,
-  "file": "VGCloud-v1.29.apk",
-  "url": "https://raw.githubusercontent.com/Denz115/Aplikasi/main/VG%20Cloud/VGCloud-v1.29.apk",
-  "size": 10454748,
-  "sha256": "c97a3489ea65c72ea883206fa2d56b7eb50a207c408a8d3b603a3cd15b8535e7",
-  "notes": "Streaming video Telegram tanpa download utuh."
+  "version": "1.30",
+  "versionCode": 31,
+  "file": "VGCloud-v1.30.apk",
+  "url": "https://raw.githubusercontent.com/Denz115/Aplikasi/main/VG%20Cloud/VGCloud-v1.30.apk",
+  "size": 10458844,
+  "sha256": "c698dfc666d219179d069e7731d57a8f829cd0a5a41977520ff30a55371a61e5",
+  "notes": "Mode Normal file sampai 1,9 GB satu file utuh, di atasnya part 100 MB; popup update tanpa gambar."
 }
