@@ -1,9 +1,9 @@
 {
-  "version": "1.26",
-  "versionCode": 27,
-  "file": "VGCloud-v1.26.apk",
-  "url": "https://raw.githubusercontent.com/Denz115/Aplikasi/main/VG%20Cloud/VGCloud-v1.26.apk",
+  "version": "1.27",
+  "versionCode": 28,
+  "file": "VGCloud-v1.27.apk",
+  "url": "https://raw.githubusercontent.com/Denz115/Aplikasi/main/VG%20Cloud/VGCloud-v1.27.apk",
   "size": 10446475,
-  "sha256": "f0f10f2833f3d682b52ce4e4fa7e20f09e2c78e21189edfd74e0d961d1055e28",
-  "notes": "Pisah file tiap akun, streaming video, subfolder, nama akun aktif, menu titik tiga pilihan, indikator Transfer, tarik refresh."
+  "sha256": "7c48eb22d0513944c09dcb8e96735ac95c889964c0db26c5df2f05616a861893",
+  "notes": "Pisah thumbnail dan indeks antar-akun, label nama akun aktif, progress Transfer tampil."
 }
