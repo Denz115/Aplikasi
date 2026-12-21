@@ -1,9 +1,9 @@
 {
-  "version": "1.28",
-  "versionCode": 29,
-  "file": "VGCloud-v1.28.apk",
-  "url": "https://raw.githubusercontent.com/Denz115/Aplikasi/main/VG%20Cloud/VGCloud-v1.28.apk",
-  "size": 10450571,
-  "sha256": "49014655fe49094453857f129e72c7a68bc78ca1e916f0901b903a8a29b6d65d",
-  "notes": "Hapus permanen membersihkan panel Mengunggah dan chip Transfer."
+  "version": "1.29",
+  "versionCode": 30,
+  "file": "VGCloud-v1.29.apk",
+  "url": "https://raw.githubusercontent.com/Denz115/Aplikasi/main/VG%20Cloud/VGCloud-v1.29.apk",
+  "size": 10454748,
+  "sha256": "c97a3489ea65c72ea883206fa2d56b7eb50a207c408a8d3b603a3cd15b8535e7",
+  "notes": "Streaming video Telegram tanpa download utuh."
 }
