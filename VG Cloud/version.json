@@ -1,9 +1,9 @@
 {
-  "version": "1.24",
-  "versionCode": 25,
-  "file": "VGCloud-v1.24.apk",
-  "url": "https://raw.githubusercontent.com/Denz115/Aplikasi/main/VG%20Cloud/VGCloud-v1.24.apk",
+  "version": "1.25",
+  "versionCode": 26,
+  "file": "VGCloud-v1.25.apk",
+  "url": "https://raw.githubusercontent.com/Denz115/Aplikasi/main/VG%20Cloud/VGCloud-v1.25.apk",
   "size": 10438283,
-  "sha256": "99744738eeeabda4f20c04df57c4ded095f590e5e6ffcdf0dc7ec250468ae0f6",
-  "notes": "Ganti akun Telegram di Pengaturan > Akun 😺\n\n• Daftar akun Telegram tersimpan, akun aktif ditandai ✓\n• Ketuk akun lain untuk ganti tanpa kode verifikasi lagi\n• Tambah akun baru cukup login sekali dengan kode verifikasi\n• Sesi dan indeks file tiap akun terpisah, tidak tercampur\n• Akun yang sekarang login tetap utuh, tanpa login ulang\n\nUpdate otomatis normal."
+  "sha256": "798fde62a96a5ef06923c6dd027f3929a08d8a90ae1d035ea884124c5bdf79a1",
+  "notes": "Perbaikan tampilan Pengaturan Akun 😺\n\n• Kartu akun Telegram sekarang ringkas, tidak lagi membengkak kosong\n• Nama akun dan tanda Akun aktif terbaca jelas\n• Tombol Hapus kecil, tombol + Tambah Akun Telegram terlihat\n• Fitur ganti akun Telegram di Pengaturan > Akun tetap sama\n\nUpdate otomatis normal."
 }
