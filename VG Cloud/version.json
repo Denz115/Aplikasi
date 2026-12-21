@@ -1,9 +1,9 @@
 {
-  "version": "1.27",
-  "versionCode": 28,
-  "file": "VGCloud-v1.27.apk",
-  "url": "https://raw.githubusercontent.com/Denz115/Aplikasi/main/VG%20Cloud/VGCloud-v1.27.apk",
-  "size": 10446475,
-  "sha256": "7c48eb22d0513944c09dcb8e96735ac95c889964c0db26c5df2f05616a861893",
-  "notes": "Pisah thumbnail dan indeks antar-akun, label nama akun aktif, progress Transfer tampil."
+  "version": "1.28",
+  "versionCode": 29,
+  "file": "VGCloud-v1.28.apk",
+  "url": "https://raw.githubusercontent.com/Denz115/Aplikasi/main/VG%20Cloud/VGCloud-v1.28.apk",
+  "size": 10450571,
+  "sha256": "49014655fe49094453857f129e72c7a68bc78ca1e916f0901b903a8a29b6d65d",
+  "notes": "Hapus permanen membersihkan panel Mengunggah dan chip Transfer."
 }
