@@ -1,9 +1,9 @@
 {
-  "version": "1.35",
-  "versionCode": 36,
-  "file": "VGCloud-v1.35.apk",
-  "url": "https://raw.githubusercontent.com/Denz115/Aplikasi/main/VG%20Cloud/VGCloud-v1.35.apk",
-  "size": 10458844,
-  "sha256": "e18d10229608585706d4d51aaeab4080af6db7d788dfd0f661621170946f90f5",
-  "notes": "Persen upload bergerak halus satu desimal dari byte nyata, bar bawah berwarna berjalan, Mode Normal sampai 1,9 GB satu file utuh per potongan kecil MTProto."
+  "version": "1.36",
+  "versionCode": 37,
+  "file": "VGCloud-v1.36.apk",
+  "url": "https://raw.githubusercontent.com/Denz115/Aplikasi/main/VG%20Cloud/VGCloud-v1.36.apk",
+  "size": 10462940,
+  "sha256": "e9355d4cc19b77af95e09e28b7be9d0beca79b97e25aebaefd9586f0831986f3",
+  "notes": "Upload streaming langsung per potongan kecil tanpa salinan sementara utuh; file tetap satu file utuh di Telegram, bukan part-part. Progress halus satu desimal dan bar gradasi berwarna."
 }
