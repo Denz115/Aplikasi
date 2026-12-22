@@ -1,9 +1,9 @@
 {
-  "version": "1.38",
-  "versionCode": 39,
-  "file": "VGCloud-v1.38.apk",
-  "url": "https://raw.githubusercontent.com/Denz115/Aplikasi/main/VG%20Cloud/VGCloud-v1.38.apk",
-  "size": 10467179,
-  "sha256": "116b90b7236d8d716fd440b8588a241f7028970aa3568150217378749dc09da1",
-  "notes": "Popup Sudah update diperbaiki, upload streaming tetap"
+  "version": "1.39",
+  "versionCode": 40,
+  "file": "VGCloud-v1.39.apk",
+  "url": "https://raw.githubusercontent.com/Denz115/Aplikasi/main/VG%20Cloud/VGCloud-v1.39.apk",
+  "size": 10471275,
+  "sha256": "ac9dd5bb3b9f78de96122c791152f3a33bbc3c55f93fc7781c52e30d08bfccf6",
+  "notes": "seek streaming ke menit tujuan"
 }
