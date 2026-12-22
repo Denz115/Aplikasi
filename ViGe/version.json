@@ -1,9 +1,9 @@
 {
-  "version": "1.54",
-  "versionCode": 55,
-  "file": "ViGe-v1.54.apk",
-  "url": "https://raw.githubusercontent.com/Denz115/Aplikasi/main/ViGe/ViGe-v1.54.apk",
+  "version": "1.55",
+  "versionCode": 56,
+  "file": "ViGe-v1.55.apk",
+  "url": "https://raw.githubusercontent.com/Denz115/Aplikasi/main/ViGe/ViGe-v1.55.apk",
   "size": 209777,
-  "sha256": "4f95c442b4e6ce278e7e41e0b5f7c4dfc74541bade3d66c665df4286f2b9bffa",
-  "notes": "ikon Ganmo dan tema default gradasi biru-sage"
+  "sha256": "45756e7c69c4abf3f79946d1a421f9ae8e29f9c5224725647c8b460f83b8b25d",
+  "notes": "background gradasi"
 }
