@@ -1,9 +1,9 @@
 {
-  "version": "1.31",
-  "versionCode": 32,
-  "file": "DNVM-v1.31.apk",
-  "url": "https://raw.githubusercontent.com/Denz115/Aplikasi/main/DN%20VM/DNVM-v1.31.apk",
-  "size": 136357,
-  "sha256": "2df48cb7e6942fd94577c7f561b3c47f861bd22199d2a54fd1de9920afd77c9c",
-  "notes": "Hai Vage! 🎉 Browser DN VM sekarang jauh lebih luas seperti 1DM: judul DN VM di atas dan tombol Unduhan/Browser di bawah hilang saat di browser, halaman web full kiri-kanan-bawah tanpa bingkai.\n\n• Satu baris toolbar tipis: tab, alamat, unduh, titik tiga\n• Kembali ke Unduhan ada di titik tiga, di atas Bookmark\n• Warna tetap mengikuti tema pastel pilihanmu\n\nSelamat mencoba, Vage! 💖"
+  "version": "1.32",
+  "versionCode": 33,
+  "file": "DNVM-v1.32.apk",
+  "url": "https://raw.githubusercontent.com/Denz115/Aplikasi/main/DN%20VM/DNVM-v1.32.apk",
+  "size": 152442,
+  "sha256": "fc0499f80a75fec6c60468bed21f49a867be1d5a4dd14e0bc986f16a0d373ef3",
+  "notes": "ikon Ganmo dan tema default gradasi biru-sage"
 }
