@@ -1,9 +1,9 @@
 {
-  "version": "1.39",
-  "versionCode": 40,
-  "file": "VGCloud-v1.39.apk",
-  "url": "https://raw.githubusercontent.com/Denz115/Aplikasi/main/VG%20Cloud/VGCloud-v1.39.apk",
+  "version": "1.40",
+  "versionCode": 41,
+  "file": "VGCloud-v1.40.apk",
+  "url": "https://raw.githubusercontent.com/Denz115/Aplikasi/main/VG%20Cloud/VGCloud-v1.40.apk",
   "size": 10471275,
-  "sha256": "ac9dd5bb3b9f78de96122c791152f3a33bbc3c55f93fc7781c52e30d08bfccf6",
-  "notes": "seek streaming ke menit tujuan"
+  "sha256": "6761a9913d7e5bfddd51d620377720f4528264e242753984af482051424ab658",
+  "notes": "hitungan file folder rekursif"
 }
