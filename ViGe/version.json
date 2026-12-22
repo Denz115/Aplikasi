@@ -1,9 +1,9 @@
 {
-  "version": "1.53",
-  "versionCode": 54,
-  "file": "ViGe-v1.53.apk",
-  "url": "https://raw.githubusercontent.com/Denz115/Aplikasi/main/ViGe/ViGe-v1.53.apk",
-  "size": 140353,
-  "sha256": "2195c9e1ff5c169daa92e0093a78a4b40f3b89022a12efecc107772cbc72a85f",
-  "notes": "Hai Vage! 🎉 Koreksi warna nih, maaf ya kemarin salah tangkap 🤣\n\n• Maksudmu gradasi cyan ke magenta dalam SATU tema, bukan dua tema terpisah — sekarang sudah dibetulkan\n• Satu bulatan tema baru: cyan menyala mengalir ke magenta, mencolok dan segar\n• Pilih di Pengaturan → Warna tema, seluruh warna aplikasi langsung mengikuti gradasi cyan-magenta\n• Popup update dan popup setelah update tetap ringkas tanpa gambar maskot\n\nSelamat mencoba, Vage! 🎵"
+  "version": "1.54",
+  "versionCode": 55,
+  "file": "ViGe-v1.54.apk",
+  "url": "https://raw.githubusercontent.com/Denz115/Aplikasi/main/ViGe/ViGe-v1.54.apk",
+  "size": 209777,
+  "sha256": "4f95c442b4e6ce278e7e41e0b5f7c4dfc74541bade3d66c665df4286f2b9bffa",
+  "notes": "ikon Ganmo dan tema default gradasi biru-sage"
 }
