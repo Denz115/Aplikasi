@@ -1,9 +1,9 @@
 {
-  "version": "1.37",
-  "versionCode": 38,
-  "file": "VGCloud-v1.37.apk",
-  "url": "https://raw.githubusercontent.com/Denz115/Aplikasi/main/VG%20Cloud/VGCloud-v1.37.apk",
+  "version": "1.38",
+  "versionCode": 39,
+  "file": "VGCloud-v1.38.apk",
+  "url": "https://raw.githubusercontent.com/Denz115/Aplikasi/main/VG%20Cloud/VGCloud-v1.38.apk",
   "size": 10467179,
-  "sha256": "f75b0ea4844a07e8d207354d1e3274f68ed598edcc93de97fa3e0366777426da",
-  "notes": "Upload streaming tanpa salinan utuh satu file Telegram"
+  "sha256": "116b90b7236d8d716fd440b8588a241f7028970aa3568150217378749dc09da1",
+  "notes": "Popup Sudah update diperbaiki, upload streaming tetap"
 }
