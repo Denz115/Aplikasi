@@ -1,9 +1,9 @@
 {
-  "version": "1.34",
-  "versionCode": 35,
-  "file": "DNVM-v1.34.apk",
-  "url": "https://raw.githubusercontent.com/Denz115/Aplikasi/main/DN%20VM/DNVM-v1.34.apk",
+  "version": "1.35",
+  "versionCode": 36,
+  "file": "DNVM-v1.35.apk",
+  "url": "https://raw.githubusercontent.com/Denz115/Aplikasi/main/DN%20VM/DNVM-v1.35.apk",
   "size": 152442,
-  "sha256": "d3316332f2baedfbefdd3e002146b7d6ab915036d2d24293846269b06270bcfb",
-  "notes": "Folder disamakan jadi satu folder DNVM saja: hasil unduhan tetap di Download/DNVM dan file update sekarang di Download/DNVM/Update, tidak ada lagi folder DN VM terpisah. Folder lama tidak dihapus. Fitur lain tidak berubah."
+  "sha256": "029675b7f9822fa6e9a6829ec984fe4619475b586dd5ae9ca2e451fbbf9627a1",
+  "notes": "Popup update otomatis pola ViGe: aplikasi memeriksa versi terbaru dan menampilkan popup update bila tersedia."
 }
