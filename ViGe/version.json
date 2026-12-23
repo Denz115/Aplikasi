@@ -1,9 +1,9 @@
 {
-  "version": "1.68",
-  "versionCode": 69,
-  "file": "ViGe-v1.68.apk",
-  "url": "https://raw.githubusercontent.com/Denz115/Aplikasi/main/ViGe/ViGe-v1.68.apk",
+  "version": "1.69",
+  "versionCode": 70,
+  "file": "ViGe-v1.69.apk",
+  "url": "https://raw.githubusercontent.com/Denz115/Aplikasi/main/ViGe/ViGe-v1.69.apk",
   "size": 217969,
-  "sha256": "8100a3296c338adef89720d99584b5120f3f99e66808ed3bcc032bc3043dd000",
-  "notes": "kapsul background selaras Efek jatuh."
+  "sha256": "2c536b9f3b86977f023b481f0223a6469e96fb2e8dd33b29118ed5ad2fc95e12",
+  "notes": "ikon love bawah dihapus"
 }
