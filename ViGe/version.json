@@ -1,9 +1,9 @@
 {
-  "version": "1.57",
-  "versionCode": 58,
-  "file": "ViGe-v1.57.apk",
-  "url": "https://raw.githubusercontent.com/Denz115/Aplikasi/main/ViGe/ViGe-v1.57.apk",
-  "size": 209777,
-  "sha256": "3e59683d73990fb401e0bb1ec6425481d4de5960be5542a4cbf510f1d45a4849",
-  "notes": "Garis tombol switch gradasi biru-hijau dengan outline kontras, tidak menyatu background. Fitur tidak berubah."
+  "version": "1.58",
+  "versionCode": 59,
+  "file": "ViGe-v1.58.apk",
+  "url": "https://raw.githubusercontent.com/Denz115/Aplikasi/main/ViGe/ViGe-v1.58.apk",
+  "size": 213873,
+  "sha256": "6783d4b47997e6ba8bb69e079abfd219e97a312f5762426ddc97a177a5d46dbd",
+  "notes": "Maskot di pemutar dan avatar kecil sekarang Ganmo kucing hitam-putih berdiri dua kaki, tanpa baju dan tanpa bola bercahaya. Fitur tidak berubah."
 }
