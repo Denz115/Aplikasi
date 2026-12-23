@@ -1,9 +1,9 @@
 {
-  "version": "1.61",
-  "versionCode": 62,
-  "file": "ViGe-v1.61.apk",
-  "url": "https://raw.githubusercontent.com/Denz115/Aplikasi/main/ViGe/ViGe-v1.61.apk",
-  "size": 213873,
-  "sha256": "171d42a73c7d59adfcd3312d166c30f882b6ea0df006a23cafaccd9f1c6cc3df",
-  "notes": "Perbaikan spectrum bar memanjang dan fitur Ganti Background foto gradient glassmorphism."
+  "version": "1.65",
+  "versionCode": 66,
+  "file": "ViGe-v1.65.apk",
+  "url": "https://raw.githubusercontent.com/Denz115/Aplikasi/main/ViGe/ViGe-v1.65.apk",
+  "size": 217969,
+  "sha256": "9c728a5128d42aed61e41d1e7ea8229253e4fbf7e19f6029cddb3823d4b2f90c",
+  "notes": "Kapsul 3D gradient glassmorphism, Pilih Foto Background."
 }
