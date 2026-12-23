@@ -1,9 +1,9 @@
 {
-  "version": "1.7",
-  "versionCode": 8,
-  "file": "VGFile-v1.7.apk",
-  "url": "https://raw.githubusercontent.com/Denz115/Aplikasi/main/VG%20File/VGFile-v1.7.apk",
+  "version": "1.8",
+  "versionCode": 9,
+  "file": "VGFile-v1.8.apk",
+  "url": "https://raw.githubusercontent.com/Denz115/Aplikasi/main/VG%20File/VGFile-v1.8.apk",
   "size": 231481,
-  "sha256": "f8466d10c6ada5ec55c2fa3b487f768c910c5ec5c529aa28b4c55e86d6f18cc4",
-  "notes": "Sistem popup update seperti aplikasi Vage lainnya: saat VG File dibuka, update baru ditawarkan lewat popup (maksimal diingatkan sekali per hari per versi), unduhan APK ada progress persen dan diverifikasi ukuran + SHA-256 sebelum installer dibuka. Sesudah update, popup ringkas perubahan utama tampil sekali. Cek Update manual di Pengaturan tetap selalu menampilkan hasil."
+  "sha256": "88d473c6713677624ef5f0f89b2bd8324a3ef4c907bc7635104b3dda1972e0e7",
+  "notes": "File terpilih sekarang bisa dibagikan ke aplikasi lain langsung dari bar bawah: satu file maupun banyak file sekaligus membuka pemilih aplikasi Android, termasuk file dari microSD. Folder tidak bisa dibagikan langsung, kompres ZIP dulu lalu bagikan ZIP-nya. Tanggal file dipendekkan agar terbaca utuh di panel sempit."
 }
