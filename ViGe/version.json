@@ -1,9 +1,9 @@
 {
-  "version": "1.66",
-  "versionCode": 67,
-  "file": "ViGe-v1.66.apk",
-  "url": "https://raw.githubusercontent.com/Denz115/Aplikasi/main/ViGe/ViGe-v1.66.apk",
+  "version": "1.68",
+  "versionCode": 69,
+  "file": "ViGe-v1.68.apk",
+  "url": "https://raw.githubusercontent.com/Denz115/Aplikasi/main/ViGe/ViGe-v1.68.apk",
   "size": 217969,
-  "sha256": "7775269ff25c51b14967c7aea693b97eddf0aacca2c8196a08201628c2598ab9",
-  "notes": "perbaikan force close kapsul background."
+  "sha256": "8100a3296c338adef89720d99584b5120f3f99e66808ed3bcc032bc3043dd000",
+  "notes": "kapsul background selaras Efek jatuh."
 }
