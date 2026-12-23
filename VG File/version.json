@@ -1,9 +1,9 @@
 {
-  "version": "1.9",
-  "versionCode": 10,
-  "file": "VGFile-v1.9.apk",
-  "url": "https://raw.githubusercontent.com/Denz115/Aplikasi/main/VG%20File/VGFile-v1.9.apk",
+  "version": "1.10",
+  "versionCode": 11,
+  "file": "VGFile-v1.10.apk",
+  "url": "https://raw.githubusercontent.com/Denz115/Aplikasi/main/VG%20File/VGFile-v1.10.apk",
   "size": 231481,
-  "sha256": "63351d251ec901dbecfe70ff7ab94162a76033ba093bbde48c50182e73ee58ae",
-  "notes": "Popup update sekarang langsung muncul setiap aplikasi dibuka bila ada versi baru, tanpa perlu cek update manual di Pengaturan. Tombol Nanti hanya menutup popup sesi itu; selama belum update, popup muncul lagi saat aplikasi dibuka berikutnya."
+  "sha256": "eda37ec6b0c8835c70f7dd87f87eeede80910e64e0e1ab241185f5ba1a3979c7",
+  "notes": "Popup update otomatis pola ViGe: aplikasi memeriksa versi terbaru dan menampilkan popup update bila tersedia."
 }
