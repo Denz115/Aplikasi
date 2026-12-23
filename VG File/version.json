@@ -1,9 +1,9 @@
 {
-  "version": "1.5",
-  "versionCode": 6,
-  "file": "VGFile-v1.5.apk",
-  "url": "https://raw.githubusercontent.com/Denz115/Aplikasi/main/VG%20File/VGFile-v1.5.apk",
+  "version": "1.6",
+  "versionCode": 7,
+  "file": "VGFile-v1.6.apk",
+  "url": "https://raw.githubusercontent.com/Denz115/Aplikasi/main/VG%20File/VGFile-v1.6.apk",
   "size": 227385,
-  "sha256": "355063722ee2fe0600a860b3a11bccc401d3b106c9702fba221272c5c024c1c6",
-  "notes": "Atas ringkas: semua fitur pindah ke titik tiga berkelompok (Lokasi/Aksi/Pengaturan). microSD terdeteksi dan bisa dibuka; bila Android menolak jalur langsung, beri akses folder sekali lewat pemilih sistem dan izinnya disimpan. Tema fresh clean dipertahankan."
+  "sha256": "52c7884c7e3abd5cf4dd3f89db29498c19f1e80b38caa954557c1159ef2e6a37",
+  "notes": "Tiap baris Pengaturan jadi kartu gradient glassmorphism lembut #B8D4E3 ke #A9C3A8 dengan tepi kaca tipis, rapi dan tidak lebay. Atas ringkas titik tiga dan microSD dipertahankan."
 }
