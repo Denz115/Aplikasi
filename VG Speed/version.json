@@ -1,9 +1,9 @@
 {
-  "version": "2.9",
-  "versionCode": 11,
-  "file": "VGSpeed-v2.9.apk",
-  "url": "https://raw.githubusercontent.com/Denz115/Aplikasi/main/VG%20Speed/VGSpeed-v2.9.apk",
+  "version": "2.10",
+  "versionCode": 12,
+  "file": "VGSpeed-v2.10.apk",
+  "url": "https://raw.githubusercontent.com/Denz115/Aplikasi/main/VG%20Speed/VGSpeed-v2.10.apk",
   "size": 534143,
-  "sha256": "a6de0d3064bc8bdc35fd88d406ebf2556702226e25deec602eebcaf77316c604",
-  "notes": "ikon Ganmo tema gradasi kunci baru"
+  "sha256": "062b14495b1d35979c7765f6527b98f535c4cd98ed5275cf8deb188e2aa316fc",
+  "notes": "Popup update otomatis pola ViGe: aplikasi memeriksa versi terbaru dan menampilkan popup update bila tersedia."
 }
