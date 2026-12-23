@@ -1,9 +1,9 @@
 {
-  "version": "1.32",
-  "versionCode": 33,
-  "file": "DNVM-v1.32.apk",
-  "url": "https://raw.githubusercontent.com/Denz115/Aplikasi/main/DN%20VM/DNVM-v1.32.apk",
+  "version": "1.33",
+  "versionCode": 34,
+  "file": "DNVM-v1.33.apk",
+  "url": "https://raw.githubusercontent.com/Denz115/Aplikasi/main/DN%20VM/DNVM-v1.33.apk",
   "size": 152442,
-  "sha256": "fc0499f80a75fec6c60468bed21f49a867be1d5a4dd14e0bc986f16a0d373ef3",
-  "notes": "ikon Ganmo dan tema default gradasi biru-sage"
+  "sha256": "e656a09164fecd41203b59f3a8067882f55fbba5970bd1ad37aac50695de2166",
+  "notes": "Popup update dan popup setelah update seperti VG Cloud: kartu putih membulat tanpa gambar, catatan gradasi bisa digeser. Fitur tidak berubah."
 }
