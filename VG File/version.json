@@ -1,9 +1,9 @@
 {
-  "version": "1.8",
-  "versionCode": 9,
-  "file": "VGFile-v1.8.apk",
-  "url": "https://raw.githubusercontent.com/Denz115/Aplikasi/main/VG%20File/VGFile-v1.8.apk",
+  "version": "1.9",
+  "versionCode": 10,
+  "file": "VGFile-v1.9.apk",
+  "url": "https://raw.githubusercontent.com/Denz115/Aplikasi/main/VG%20File/VGFile-v1.9.apk",
   "size": 231481,
-  "sha256": "88d473c6713677624ef5f0f89b2bd8324a3ef4c907bc7635104b3dda1972e0e7",
-  "notes": "File terpilih sekarang bisa dibagikan ke aplikasi lain langsung dari bar bawah: satu file maupun banyak file sekaligus membuka pemilih aplikasi Android, termasuk file dari microSD. Folder tidak bisa dibagikan langsung, kompres ZIP dulu lalu bagikan ZIP-nya. Tanggal file dipendekkan agar terbaca utuh di panel sempit."
+  "sha256": "63351d251ec901dbecfe70ff7ab94162a76033ba093bbde48c50182e73ee58ae",
+  "notes": "Popup update sekarang langsung muncul setiap aplikasi dibuka bila ada versi baru, tanpa perlu cek update manual di Pengaturan. Tombol Nanti hanya menutup popup sesi itu; selama belum update, popup muncul lagi saat aplikasi dibuka berikutnya."
 }
