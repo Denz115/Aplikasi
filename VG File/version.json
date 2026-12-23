@@ -1,9 +1,9 @@
 {
-  "version": "1.6",
-  "versionCode": 7,
-  "file": "VGFile-v1.6.apk",
-  "url": "https://raw.githubusercontent.com/Denz115/Aplikasi/main/VG%20File/VGFile-v1.6.apk",
-  "size": 227385,
-  "sha256": "52c7884c7e3abd5cf4dd3f89db29498c19f1e80b38caa954557c1159ef2e6a37",
-  "notes": "Tiap baris Pengaturan jadi kartu gradient glassmorphism lembut #B8D4E3 ke #A9C3A8 dengan tepi kaca tipis, rapi dan tidak lebay. Atas ringkas titik tiga dan microSD dipertahankan."
+  "version": "1.7",
+  "versionCode": 8,
+  "file": "VGFile-v1.7.apk",
+  "url": "https://raw.githubusercontent.com/Denz115/Aplikasi/main/VG%20File/VGFile-v1.7.apk",
+  "size": 231481,
+  "sha256": "f8466d10c6ada5ec55c2fa3b487f768c910c5ec5c529aa28b4c55e86d6f18cc4",
+  "notes": "Sistem popup update seperti aplikasi Vage lainnya: saat VG File dibuka, update baru ditawarkan lewat popup (maksimal diingatkan sekali per hari per versi), unduhan APK ada progress persen dan diverifikasi ukuran + SHA-256 sebelum installer dibuka. Sesudah update, popup ringkas perubahan utama tampil sekali. Cek Update manual di Pengaturan tetap selalu menampilkan hasil."
 }
