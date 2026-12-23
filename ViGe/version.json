@@ -1,9 +1,9 @@
 {
-  "version": "1.55",
-  "versionCode": 56,
-  "file": "ViGe-v1.55.apk",
-  "url": "https://raw.githubusercontent.com/Denz115/Aplikasi/main/ViGe/ViGe-v1.55.apk",
+  "version": "1.57",
+  "versionCode": 58,
+  "file": "ViGe-v1.57.apk",
+  "url": "https://raw.githubusercontent.com/Denz115/Aplikasi/main/ViGe/ViGe-v1.57.apk",
   "size": 209777,
-  "sha256": "45756e7c69c4abf3f79946d1a421f9ae8e29f9c5224725647c8b460f83b8b25d",
-  "notes": "background gradasi"
+  "sha256": "3e59683d73990fb401e0bb1ec6425481d4de5960be5542a4cbf510f1d45a4849",
+  "notes": "Garis tombol switch gradasi biru-hijau dengan outline kontras, tidak menyatu background. Fitur tidak berubah."
 }
