@@ -1,9 +1,9 @@
 {
-  "version": "1.3",
-  "versionCode": 4,
-  "file": "VGFile-v1.3.apk",
-  "url": "https://raw.githubusercontent.com/Denz115/Aplikasi/main/VG%20File/VGFile-v1.3.apk",
-  "size": 215097,
-  "sha256": "077e44202b42bfbfe4c13f46b37265aae6ae7b9a323271679a536859576bdae7",
-  "notes": "UI modern bersih dengan pilihan tema Gradasi/Terang/Gelap, Pengaturan titik tiga dengan ikon info, bookmark folder, bagikan file, salin path, sortir dan file tersembunyi tersimpan, Cek Update verifikasi ukuran dan SHA-256."
+  "version": "1.5",
+  "versionCode": 6,
+  "file": "VGFile-v1.5.apk",
+  "url": "https://raw.githubusercontent.com/Denz115/Aplikasi/main/VG%20File/VGFile-v1.5.apk",
+  "size": 227385,
+  "sha256": "355063722ee2fe0600a860b3a11bccc401d3b106c9702fba221272c5c024c1c6",
+  "notes": "Atas ringkas: semua fitur pindah ke titik tiga berkelompok (Lokasi/Aksi/Pengaturan). microSD terdeteksi dan bisa dibuka; bila Android menolak jalur langsung, beri akses folder sekali lewat pemilih sistem dan izinnya disimpan. Tema fresh clean dipertahankan."
 }
