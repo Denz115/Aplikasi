@@ -1,9 +1,9 @@
 {
-  "version": "1.65",
-  "versionCode": 66,
-  "file": "ViGe-v1.65.apk",
-  "url": "https://raw.githubusercontent.com/Denz115/Aplikasi/main/ViGe/ViGe-v1.65.apk",
+  "version": "1.66",
+  "versionCode": 67,
+  "file": "ViGe-v1.66.apk",
+  "url": "https://raw.githubusercontent.com/Denz115/Aplikasi/main/ViGe/ViGe-v1.66.apk",
   "size": 217969,
-  "sha256": "9c728a5128d42aed61e41d1e7ea8229253e4fbf7e19f6029cddb3823d4b2f90c",
-  "notes": "Kapsul 3D gradient glassmorphism, Pilih Foto Background."
+  "sha256": "7775269ff25c51b14967c7aea693b97eddf0aacca2c8196a08201628c2598ab9",
+  "notes": "perbaikan force close kapsul background."
 }
