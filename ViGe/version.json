@@ -1,9 +1,9 @@
 {
-  "version": "1.60",
-  "versionCode": 61,
-  "file": "ViGe-v1.60.apk",
-  "url": "https://raw.githubusercontent.com/Denz115/Aplikasi/main/ViGe/ViGe-v1.60.apk",
+  "version": "1.61",
+  "versionCode": 62,
+  "file": "ViGe-v1.61.apk",
+  "url": "https://raw.githubusercontent.com/Denz115/Aplikasi/main/ViGe/ViGe-v1.61.apk",
   "size": 213873,
   "sha256": "8c607af3297ca54e3f7e87b2f699d317362be3aef4266409604c6b23903b69a9",
-  "notes": "Garis waktu dan garis volume tetap satu garis ramping, warnanya biru dan hijau pekat agar tidak menyatu background. Fitur tidak berubah."
+  "notes": "Garis waktu dan garis volume tetap satu garis ramping, warnanya biru dan hijau pekat agar tetap terlihat di atas video apa pun. Baterai di kiri atas kini hanya angka, tanpa keterangan dan tanpa lambang."
 }
