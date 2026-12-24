@@ -1,0 +1,9 @@
+{
+  "version": "1.4",
+  "versionCode": 5,
+  "file": "TugasTiara-v1.4.apk",
+  "url": "https://raw.githubusercontent.com/Denz115/Aplikasi/main/Tugas%20Tiara/TugasTiara-v1.4.apk",
+  "size": 264181,
+  "sha256": "3d8d35aa4cbe0eb29002b199bbfde6a5a75a8fd23c23aa1bfb338f77f6b585b2",
+  "notes": "Popup update otomatis pola ViGe: aplikasi memeriksa versi terbaru saat dibuka/kembali dan berkala tiap 5 menit selama dipakai, lalu menampilkan popup update bila tersedia. Fitur lain tidak berubah."
+}
