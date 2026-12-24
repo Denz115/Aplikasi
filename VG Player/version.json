@@ -1,0 +1,9 @@
+{
+  "version": "2.7",
+  "versionCode": 14,
+  "file": "VGPlayer-v2.7.apk",
+  "url": "https://raw.githubusercontent.com/Denz115/Aplikasi/main/VG%20Player/VGPlayer-v2.7.apk",
+  "size": 12891258,
+  "sha256": "b691f007c4c125e28525302fd48bdb51f29da42a8deb1945aa72efbb840eab83",
+  "notes": "Popup update otomatis pola ViGe: aplikasi memeriksa versi terbaru dan menampilkan popup update bila tersedia."
+}
