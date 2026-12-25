@@ -1,9 +1,9 @@
 {
-  "version": "1.35",
-  "versionCode": 36,
-  "file": "DNVM-v1.35.apk",
-  "url": "https://raw.githubusercontent.com/Denz115/Aplikasi/main/DN%20VM/DNVM-v1.35.apk",
+  "version": "1.36",
+  "versionCode": 37,
+  "file": "DNVM-v1.36.apk",
+  "url": "https://raw.githubusercontent.com/Denz115/Aplikasi/main/DN%20VM/DNVM-v1.36.apk",
   "size": 152442,
-  "sha256": "029675b7f9822fa6e9a6829ec984fe4619475b586dd5ae9ca2e451fbbf9627a1",
-  "notes": "Popup update otomatis pola ViGe: aplikasi memeriksa versi terbaru dan menampilkan popup update bila tersedia."
+  "sha256": "e2dbf349974960147d93eebefb839165b80d10a6d7220bba49911f0e701bee85",
+  "notes": "Sekarang bisa unduh ke folder pilihan sendiri termasuk microSD dan folder di dalamnya: ketuk Folder tujuan lalu Pilih folder / microSD. Unduhan yang di-pause lalu aplikasi ditutup bisa dilanjutkan sesudah dibuka lagi, termasuk HLS .ts. Semua fitur lain tetap sama, tidak ada yang dihapus."
 }
