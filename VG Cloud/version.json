@@ -1,9 +1,9 @@
 {
-  "version": "1.42",
-  "versionCode": 43,
-  "file": "VGCloud-v1.42.apk",
-  "url": "https://raw.githubusercontent.com/Denz115/Aplikasi/main/VG%20Cloud/VGCloud-v1.42.apk",
-  "size": 10647480,
-  "sha256": "a63c10d7c11670230334fc69a0ce149211bd28d2a03480c344a4f5457afff337",
-  "notes": "Popup update otomatis pola ViGe: aplikasi memeriksa versi terbaru dan menampilkan popup update bila tersedia."
+  "version": "1.43",
+  "versionCode": 44,
+  "file": "VGCloud-v1.43.apk",
+  "url": "https://raw.githubusercontent.com/Denz115/Aplikasi/main/VG%20Cloud/VGCloud-v1.43.apk",
+  "size": 10651576,
+  "sha256": "6e0b63da57610d525bcadb7a3611cf773581dd280022793a896262fe10354111",
+  "notes": "Fitur baru Pindai file baru di channel di Pengaturan Akun: file yang dipindah atau diteruskan manual ke channel VG Cloud bisa dipindai, masuk daftar sesuai folder jenisnya, dan index.json diperbarui otomatis. File lama tidak dihapus atau ditimpa, duplikat dilewati. Fitur lain tidak berubah."
 }
