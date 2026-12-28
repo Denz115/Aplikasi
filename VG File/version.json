@@ -1,9 +1,9 @@
 {
-  "version": "1.14",
-  "versionCode": 15,
-  "file": "VGFile-v1.14.apk",
-  "url": "https://raw.githubusercontent.com/Denz115/Aplikasi/main/VG%20File/VGFile-v1.14.apk",
+  "version": "1.15",
+  "versionCode": 16,
+  "file": "VGFile-v1.15.apk",
+  "url": "https://raw.githubusercontent.com/Denz115/Aplikasi/main/VG%20File/VGFile-v1.15.apk",
   "size": 247865,
-  "sha256": "26a4893573a494d1f1ed651448139a728746d71acbaf797182e2472428ccebe9",
-  "notes": "hapus LOKASI titik tiga tarik refresh"
+  "sha256": "d8a8bf5ae2433e691f8eb087e10a6bead00a610991f03ae3df8ee5a635623d16",
+  "notes": "ingat posisi folder panel terakhir"
 }
