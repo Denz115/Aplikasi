@@ -1,9 +1,9 @@
 {
-  "version": "1.13",
-  "versionCode": 14,
-  "file": "VGFile-v1.13.apk",
-  "url": "https://raw.githubusercontent.com/Denz115/Aplikasi/main/VG%20File/VGFile-v1.13.apk",
-  "size": 243769,
-  "sha256": "53eb6ab7f75992ec0e05189a38447b87b6f4f8c2f8b63a56cf8afce3062f6dbd",
-  "notes": "panel slide dan laci VG glassmorphism"
+  "version": "1.14",
+  "versionCode": 15,
+  "file": "VGFile-v1.14.apk",
+  "url": "https://raw.githubusercontent.com/Denz115/Aplikasi/main/VG%20File/VGFile-v1.14.apk",
+  "size": 247865,
+  "sha256": "26a4893573a494d1f1ed651448139a728746d71acbaf797182e2472428ccebe9",
+  "notes": "hapus LOKASI titik tiga tarik refresh"
 }
