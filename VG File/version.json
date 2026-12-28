@@ -1,9 +1,9 @@
 {
-  "version": "1.17",
-  "versionCode": 18,
-  "file": "VGFile-v1.17.apk",
-  "url": "https://raw.githubusercontent.com/Denz115/Aplikasi/main/VG%20File/VGFile-v1.17.apk",
-  "size": 251961,
-  "sha256": "5bb70fe167fe4ba01c62df5646decea9bedcf888034369e9d478e7ea5456fadf",
-  "notes": "jalur folder breadcrumb dan bar ikon ubah nama"
+  "version": "1.18",
+  "versionCode": 19,
+  "file": "VGFile-v1.18.apk",
+  "url": "https://raw.githubusercontent.com/Denz115/Aplikasi/main/VG%20File/VGFile-v1.18.apk",
+  "size": 416240,
+  "sha256": "5dfe9ba7880c900183338a75f624f38a0f44539d8e0147780ee07acc8189a8bb",
+  "notes": "font Quicksand waktu jam menit detik jumlah isi folder"
 }
