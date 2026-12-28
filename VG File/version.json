@@ -1,9 +1,9 @@
 {
-  "version": "1.15",
-  "versionCode": 16,
-  "file": "VGFile-v1.15.apk",
-  "url": "https://raw.githubusercontent.com/Denz115/Aplikasi/main/VG%20File/VGFile-v1.15.apk",
-  "size": 247865,
-  "sha256": "d8a8bf5ae2433e691f8eb087e10a6bead00a610991f03ae3df8ee5a635623d16",
-  "notes": "ingat posisi folder panel terakhir"
+  "version": "1.17",
+  "versionCode": 18,
+  "file": "VGFile-v1.17.apk",
+  "url": "https://raw.githubusercontent.com/Denz115/Aplikasi/main/VG%20File/VGFile-v1.17.apk",
+  "size": 251961,
+  "sha256": "5bb70fe167fe4ba01c62df5646decea9bedcf888034369e9d478e7ea5456fadf",
+  "notes": "jalur folder breadcrumb dan bar ikon ubah nama"
 }
