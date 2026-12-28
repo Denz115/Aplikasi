@@ -1,9 +1,9 @@
 {
-  "version": "1.10",
-  "versionCode": 11,
-  "file": "VGFile-v1.10.apk",
-  "url": "https://raw.githubusercontent.com/Denz115/Aplikasi/main/VG%20File/VGFile-v1.10.apk",
+  "version": "1.11",
+  "versionCode": 12,
+  "file": "VGFile-v1.11.apk",
+  "url": "https://raw.githubusercontent.com/Denz115/Aplikasi/main/VG%20File/VGFile-v1.11.apk",
   "size": 231481,
-  "sha256": "eda37ec6b0c8835c70f7dd87f87eeede80910e64e0e1ab241185f5ba1a3979c7",
-  "notes": "Popup update otomatis pola ViGe: aplikasi memeriksa versi terbaru dan menampilkan popup update bila tersedia."
+  "sha256": "6af824ac7678d690a7ee152db15ed3e82c34c2483eb3e394c255d04a9497d153",
+  "notes": "Penyimpanan aplikasi ganda Xiaomi."
 }
