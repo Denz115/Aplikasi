@@ -1,9 +1,9 @@
 {
-  "version": "1.18",
-  "versionCode": 19,
-  "file": "VGFile-v1.18.apk",
-  "url": "https://raw.githubusercontent.com/Denz115/Aplikasi/main/VG%20File/VGFile-v1.18.apk",
+  "version": "1.19",
+  "versionCode": 20,
+  "file": "VGFile-v1.19.apk",
+  "url": "https://raw.githubusercontent.com/Denz115/Aplikasi/main/VG%20File/VGFile-v1.19.apk",
   "size": 416240,
-  "sha256": "5dfe9ba7880c900183338a75f624f38a0f44539d8e0147780ee07acc8189a8bb",
-  "notes": "font Quicksand waktu jam menit detik jumlah isi folder"
+  "sha256": "22875a5b163b17c7251f7156c56c9e507a74d653a2dea78faaf7402d31582dbb",
+  "notes": "kotak daftar turun bar memori terlihat breadcrumb segmen depan tetap bisa diklik"
 }
