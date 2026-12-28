@@ -1,9 +1,9 @@
 {
-  "version": "1.11",
-  "versionCode": 12,
-  "file": "VGFile-v1.11.apk",
-  "url": "https://raw.githubusercontent.com/Denz115/Aplikasi/main/VG%20File/VGFile-v1.11.apk",
-  "size": 231481,
-  "sha256": "6af824ac7678d690a7ee152db15ed3e82c34c2483eb3e394c255d04a9497d153",
-  "notes": "Penyimpanan aplikasi ganda Xiaomi."
+  "version": "1.13",
+  "versionCode": 14,
+  "file": "VGFile-v1.13.apk",
+  "url": "https://raw.githubusercontent.com/Denz115/Aplikasi/main/VG%20File/VGFile-v1.13.apk",
+  "size": 243769,
+  "sha256": "53eb6ab7f75992ec0e05189a38447b87b6f4f8c2f8b63a56cf8afce3062f6dbd",
+  "notes": "panel slide dan laci VG glassmorphism"
 }
