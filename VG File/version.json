@@ -1,9 +1,9 @@
 {
-  "version": "1.20",
-  "versionCode": 21,
-  "file": "VGFile-v1.20.apk",
-  "url": "https://raw.githubusercontent.com/Denz115/Aplikasi/main/VG%20File/VGFile-v1.20.apk",
+  "version": "1.21",
+  "versionCode": 22,
+  "file": "VGFile-v1.21.apk",
+  "url": "https://raw.githubusercontent.com/Denz115/Aplikasi/main/VG%20File/VGFile-v1.21.apk",
   "size": 420336,
-  "sha256": "b7be26fad045babe517a5a593b71fced82d0c6faf2d889620f4decedba4c0687",
-  "notes": "ceklis hapus permanen popup sampah"
+  "sha256": "b63c9c99efe543973d6098167d53002ffd82080b04821b313abed763da36a9ea",
+  "notes": "data dan obb android salin hapus ganti nama"
 }
