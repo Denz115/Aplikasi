@@ -1,9 +1,9 @@
 {
-  "version": "1.21",
-  "versionCode": 22,
-  "file": "VGFile-v1.21.apk",
-  "url": "https://raw.githubusercontent.com/Denz115/Aplikasi/main/VG%20File/VGFile-v1.21.apk",
-  "size": 420336,
-  "sha256": "b63c9c99efe543973d6098167d53002ffd82080b04821b313abed763da36a9ea",
-  "notes": "data dan obb android salin hapus ganti nama"
+  "version": "1.22",
+  "versionCode": 23,
+  "file": "VGFile-v1.22.apk",
+  "url": "https://raw.githubusercontent.com/Denz115/Aplikasi/main/VG%20File/VGFile-v1.22.apk",
+  "size": 424432,
+  "sha256": "bac28c60bf26bf5fc80b7c8263ceab2bf5763302fdc35172b798dbd28fa5c2c6",
+  "notes": "buka data android di Files sistem"
 }
