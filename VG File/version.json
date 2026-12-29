@@ -1,9 +1,9 @@
 {
-  "version": "1.22",
-  "versionCode": 23,
-  "file": "VGFile-v1.22.apk",
-  "url": "https://raw.githubusercontent.com/Denz115/Aplikasi/main/VG%20File/VGFile-v1.22.apk",
+  "version": "1.24",
+  "versionCode": 25,
+  "file": "VGFile-v1.24.apk",
+  "url": "https://raw.githubusercontent.com/Denz115/Aplikasi/main/VG%20File/VGFile-v1.24.apk",
   "size": 424432,
-  "sha256": "bac28c60bf26bf5fc80b7c8263ceab2bf5763302fdc35172b798dbd28fa5c2c6",
-  "notes": "buka data android di Files sistem"
+  "sha256": "4472f35722f8854ee84fa2de14f2a9fbc4a838c36aa66b6e542d54d9ec06cc7d",
+  "notes": "data Android tanpa aplikasi tambahan, update anti cache"
 }
