@@ -1,9 +1,9 @@
 {
-  "version": "1.25",
-  "versionCode": 26,
-  "file": "VGFile-v1.25.apk",
-  "url": "https://raw.githubusercontent.com/Denz115/Aplikasi/main/VG%20File/VGFile-v1.25.apk",
-  "size": 432624,
-  "sha256": "7e50cae0772824a53ca2ca48a8a073e6beb3f2f51d3b0982ff5b751dc1f6405b",
-  "notes": "thumbnail foto/video dan View Option di titik tiga: Daftar/Grid, ukuran ikon, urutan, berkas tersembunyi"
+  "version": "1.26",
+  "versionCode": 27,
+  "file": "VGFile-v1.26.apk",
+  "url": "https://raw.githubusercontent.com/Denz115/Aplikasi/main/VG%20File/VGFile-v1.26.apk",
+  "size": 436720,
+  "sha256": "c160bbc023d413833d4b6d266e047ee7864789cfb3a41b208c09617f9c22d4f5",
+  "notes": "pindah sesama volume rename instan tanpa salin ulang, salin beda volume buffer 1 MB, dialog pindah/salin persen dan kecepatan nyata"
 }
