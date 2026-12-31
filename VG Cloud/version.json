@@ -1,9 +1,9 @@
 {
-  "version": "1.45",
-  "versionCode": 46,
-  "file": "VGCloud-v1.45.apk",
-  "url": "https://raw.githubusercontent.com/Denz115/Aplikasi/main/VG%20Cloud/VGCloud-v1.45.apk",
+  "version": "1.46",
+  "versionCode": 47,
+  "file": "VGCloud-v1.46.apk",
+  "url": "https://raw.githubusercontent.com/Denz115/Aplikasi/main/VG%20Cloud/VGCloud-v1.46.apk",
   "size": 10651648,
-  "sha256": "742b81cae8058170ba141967c398fc1bde5399f49bc89fc68734f4a46b3c9368",
-  "notes": "Popup Pengaturan sekarang gradasi penuh tanpa putih di atas dan bawah. Fitur lain tetap sama."
+  "sha256": "8a24be109c73a2fa4e8958261751910c28989f3fb82c7f04ae85df7b3d9f40a1",
+  "notes": "Warna panel dialog diganti gradasi biru-hijau kesukaan Vage, teks gelap biar kelihatan. Fitur lain tidak diubah."
 }
