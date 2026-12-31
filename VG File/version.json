@@ -1,9 +1,9 @@
 {
-  "version": "1.26",
-  "versionCode": 27,
-  "file": "VGFile-v1.26.apk",
-  "url": "https://raw.githubusercontent.com/Denz115/Aplikasi/main/VG%20File/VGFile-v1.26.apk",
+  "version": "1.27",
+  "versionCode": 28,
+  "file": "VGFile-v1.27.apk",
+  "url": "https://raw.githubusercontent.com/Denz115/Aplikasi/main/VG%20File/VGFile-v1.27.apk",
   "size": 436720,
-  "sha256": "c160bbc023d413833d4b6d266e047ee7864789cfb3a41b208c09617f9c22d4f5",
-  "notes": "pindah sesama volume rename instan tanpa salin ulang, salin beda volume buffer 1 MB, dialog pindah/salin persen dan kecepatan nyata"
+  "sha256": "49001782abbfce68fe3b2fa05cbea5eba50a8ed05abef33e6baa0238ef4b6ab5",
+  "notes": "keterangan folder menampilkan total ukuran isi folder"
 }
