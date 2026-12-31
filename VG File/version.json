@@ -1,9 +1,9 @@
 {
-  "version": "1.24",
-  "versionCode": 25,
-  "file": "VGFile-v1.24.apk",
-  "url": "https://raw.githubusercontent.com/Denz115/Aplikasi/main/VG%20File/VGFile-v1.24.apk",
-  "size": 424432,
-  "sha256": "4472f35722f8854ee84fa2de14f2a9fbc4a838c36aa66b6e542d54d9ec06cc7d",
-  "notes": "data Android tanpa aplikasi tambahan, update anti cache"
+  "version": "1.25",
+  "versionCode": 26,
+  "file": "VGFile-v1.25.apk",
+  "url": "https://raw.githubusercontent.com/Denz115/Aplikasi/main/VG%20File/VGFile-v1.25.apk",
+  "size": 432624,
+  "sha256": "7e50cae0772824a53ca2ca48a8a073e6beb3f2f51d3b0982ff5b751dc1f6405b",
+  "notes": "thumbnail foto/video dan View Option di titik tiga: Daftar/Grid, ukuran ikon, urutan, berkas tersembunyi"
 }
