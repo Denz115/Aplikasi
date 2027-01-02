@@ -1,9 +1,9 @@
 {
-  "version": "1.27",
-  "versionCode": 28,
-  "file": "VGFile-v1.27.apk",
-  "url": "https://raw.githubusercontent.com/Denz115/Aplikasi/main/VG%20File/VGFile-v1.27.apk",
-  "size": 436720,
-  "sha256": "49001782abbfce68fe3b2fa05cbea5eba50a8ed05abef33e6baa0238ef4b6ab5",
-  "notes": "keterangan folder menampilkan total ukuran isi folder"
+  "version": "1.28",
+  "versionCode": 29,
+  "file": "VGFile-v1.28.apk",
+  "url": "https://raw.githubusercontent.com/Denz115/Aplikasi/main/VG%20File/VGFile-v1.28.apk",
+  "size": 449008,
+  "sha256": "29a7bcae266c4f524817e2eb6f7a8e5f9997e39d05f1afbeb6cbda9625d23b22",
+  "notes": "Paket pertama: pencarian global dengan filter jenis/ukuran/tanggal, rename massal berpola dengan pratinjau, checksum MD5/SHA-256, properti APK lengkap. Fitur lama tetap sama."
 }
